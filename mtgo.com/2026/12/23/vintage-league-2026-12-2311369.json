@@ -9,9 +9,9 @@
     "decks": [
         {
             "date": "2026-12-23",
-            "player": "gusti99",
+            "player": "Miharu_Fuyumiya",
             "result": null,
-            "anchor_uri": "https://www.mtgo.com/decklist/vintage-league-2026-12-2311369#deck_gusti99",
+            "anchor_uri": "https://www.mtgo.com/decklist/vintage-league-2026-12-2311369#deck_Miharu_Fuyumiya",
             "mainboard": [
                 {
                     "count": 1,
@@ -19,7 +19,15 @@
                 },
                 {
                     "count": 1,
-                    "name": "Lotus Petal"
+                    "name": "Mana Crypt"
+                },
+                {
+                    "count": 1,
+                    "name": "Mana Vault"
+                },
+                {
+                    "count": 1,
+                    "name": "Mox Emerald"
                 },
                 {
                     "count": 1,
@@ -27,51 +35,59 @@
                 },
                 {
                     "count": 1,
+                    "name": "Mox Opal"
+                },
+                {
+                    "count": 1,
+                    "name": "Mox Pearl"
+                },
+                {
+                    "count": 1,
+                    "name": "Mox Ruby"
+                },
+                {
+                    "count": 1,
                     "name": "Mox Sapphire"
                 },
                 {
                     "count": 1,
-                    "name": "Grief"
-                },
-                {
-                    "count": 4,
-                    "name": "Street Wraith"
-                },
-                {
-                    "count": 2,
-                    "name": "Thassa's Oracle"
+                    "name": "Sol Ring"
                 },
                 {
                     "count": 1,
-                    "name": "Necropotence"
+                    "name": "Soul-Guide Lantern"
+                },
+                {
+                    "count": 1,
+                    "name": "Vexing Bauble"
+                },
+                {
+                    "count": 2,
+                    "name": "Hexing Squelcher"
+                },
+                {
+                    "count": 1,
+                    "name": "Snapcaster Mage"
+                },
+                {
+                    "count": 4,
+                    "name": "Thundertrap Trainer"
                 },
                 {
                     "count": 1,
                     "name": "Ancestral Recall"
                 },
                 {
-                    "count": 1,
-                    "name": "Brainstorm"
-                },
-                {
-                    "count": 1,
-                    "name": "Chain of Vapor"
-                },
-                {
-                    "count": 4,
-                    "name": "Dark Ritual"
-                },
-                {
-                    "count": 1,
-                    "name": "Demonic Consultation"
-                },
-                {
-                    "count": 1,
-                    "name": "Dig Through Time"
+                    "count": 2,
+                    "name": "Flame of Anor"
                 },
                 {
                     "count": 2,
                     "name": "Flusterstorm"
+                },
+                {
+                    "count": 1,
+                    "name": "Force of Negation"
                 },
                 {
                     "count": 4,
@@ -79,22 +95,18 @@
                 },
                 {
                     "count": 1,
-                    "name": "Gush"
-                },
-                {
-                    "count": 1,
                     "name": "Mental Misstep"
                 },
                 {
-                    "count": 1,
-                    "name": "Mystical Tutor"
-                },
-                {
-                    "count": 1,
-                    "name": "Vampiric Tutor"
+                    "count": 4,
+                    "name": "Paradoxical Outcome"
                 },
                 {
                     "count": 2,
+                    "name": "Swords to Plowshares"
+                },
+                {
+                    "count": 1,
                     "name": "Flooded Strand"
                 },
                 {
@@ -102,11 +114,15 @@
                     "name": "Island"
                 },
                 {
+                    "count": 1,
+                    "name": "Karakas"
+                },
+                {
                     "count": 2,
                     "name": "Misty Rainforest"
                 },
                 {
-                    "count": 2,
+                    "count": 1,
                     "name": "Polluted Delta"
                 },
                 {
@@ -115,39 +131,39 @@
                 },
                 {
                     "count": 1,
-                    "name": "Undercity Sewers"
+                    "name": "Tolarian Academy"
                 },
                 {
-                    "count": 4,
-                    "name": "Underground Sea"
-                },
-                {
-                    "count": 1,
-                    "name": "Demonic Tutor"
-                },
-                {
-                    "count": 4,
-                    "name": "Doomsday"
+                    "count": 3,
+                    "name": "Tundra"
                 },
                 {
                     "count": 1,
-                    "name": "Flow State"
+                    "name": "Urza's Saga"
+                },
+                {
+                    "count": 2,
+                    "name": "Volcanic Island"
+                },
+                {
+                    "count": 1,
+                    "name": "Forth Eorlingas!"
                 },
                 {
                     "count": 1,
                     "name": "Gitaxian Probe"
                 },
                 {
-                    "count": 4,
-                    "name": "Ponder"
-                },
-                {
-                    "count": 2,
-                    "name": "Preordain"
+                    "count": 1,
+                    "name": "Lórien Revealed"
                 },
                 {
                     "count": 1,
-                    "name": "Thoughtseize"
+                    "name": "Prismatic Ending"
+                },
+                {
+                    "count": 4,
+                    "name": "Stock Up"
                 },
                 {
                     "count": 1,
@@ -156,56 +172,32 @@
             ],
             "sideboard": [
                 {
-                    "count": 2,
+                    "count": 4,
                     "name": "Commandeer"
                 },
                 {
+                    "count": 1,
+                    "name": "Lurrus of the Dream-Den"
+                },
+                {
                     "count": 2,
-                    "name": "Consign to Memory"
+                    "name": "Pithing Needle"
                 },
                 {
                     "count": 1,
-                    "name": "Dismember"
+                    "name": "Seal of Cleansing"
                 },
                 {
-                    "count": 1,
-                    "name": "Duress"
+                    "count": 3,
+                    "name": "Soul-Guide Lantern"
                 },
                 {
-                    "count": 1,
-                    "name": "Fatal Push"
+                    "count": 2,
+                    "name": "Swords to Plowshares"
                 },
                 {
-                    "count": 1,
-                    "name": "Force of Negation"
-                },
-                {
-                    "count": 1,
-                    "name": "Grafdigger's Cage"
-                },
-                {
-                    "count": 1,
-                    "name": "Long Goodbye"
-                },
-                {
-                    "count": 1,
-                    "name": "Mindbreak Trap"
-                },
-                {
-                    "count": 1,
-                    "name": "Mystical Dispute"
-                },
-                {
-                    "count": 1,
-                    "name": "Null Rod"
-                },
-                {
-                    "count": 1,
-                    "name": "Snuff Out"
-                },
-                {
-                    "count": 1,
-                    "name": "Steel Sabotage"
+                    "count": 2,
+                    "name": "Test of Talents"
                 }
             ],
             "notes": null
@@ -419,6 +411,209 @@
         },
         {
             "date": "2026-12-23",
+            "player": "gusti99",
+            "result": null,
+            "anchor_uri": "https://www.mtgo.com/decklist/vintage-league-2026-12-2311369#deck_gusti99",
+            "mainboard": [
+                {
+                    "count": 1,
+                    "name": "Black Lotus"
+                },
+                {
+                    "count": 1,
+                    "name": "Lotus Petal"
+                },
+                {
+                    "count": 1,
+                    "name": "Mox Jet"
+                },
+                {
+                    "count": 1,
+                    "name": "Mox Sapphire"
+                },
+                {
+                    "count": 1,
+                    "name": "Grief"
+                },
+                {
+                    "count": 4,
+                    "name": "Street Wraith"
+                },
+                {
+                    "count": 2,
+                    "name": "Thassa's Oracle"
+                },
+                {
+                    "count": 1,
+                    "name": "Necropotence"
+                },
+                {
+                    "count": 1,
+                    "name": "Ancestral Recall"
+                },
+                {
+                    "count": 1,
+                    "name": "Brainstorm"
+                },
+                {
+                    "count": 1,
+                    "name": "Chain of Vapor"
+                },
+                {
+                    "count": 4,
+                    "name": "Dark Ritual"
+                },
+                {
+                    "count": 1,
+                    "name": "Demonic Consultation"
+                },
+                {
+                    "count": 1,
+                    "name": "Dig Through Time"
+                },
+                {
+                    "count": 2,
+                    "name": "Flusterstorm"
+                },
+                {
+                    "count": 4,
+                    "name": "Force of Will"
+                },
+                {
+                    "count": 1,
+                    "name": "Gush"
+                },
+                {
+                    "count": 1,
+                    "name": "Mental Misstep"
+                },
+                {
+                    "count": 1,
+                    "name": "Mystical Tutor"
+                },
+                {
+                    "count": 1,
+                    "name": "Vampiric Tutor"
+                },
+                {
+                    "count": 2,
+                    "name": "Flooded Strand"
+                },
+                {
+                    "count": 1,
+                    "name": "Island"
+                },
+                {
+                    "count": 2,
+                    "name": "Misty Rainforest"
+                },
+                {
+                    "count": 2,
+                    "name": "Polluted Delta"
+                },
+                {
+                    "count": 2,
+                    "name": "Scalding Tarn"
+                },
+                {
+                    "count": 1,
+                    "name": "Undercity Sewers"
+                },
+                {
+                    "count": 4,
+                    "name": "Underground Sea"
+                },
+                {
+                    "count": 1,
+                    "name": "Demonic Tutor"
+                },
+                {
+                    "count": 4,
+                    "name": "Doomsday"
+                },
+                {
+                    "count": 1,
+                    "name": "Flow State"
+                },
+                {
+                    "count": 1,
+                    "name": "Gitaxian Probe"
+                },
+                {
+                    "count": 4,
+                    "name": "Ponder"
+                },
+                {
+                    "count": 2,
+                    "name": "Preordain"
+                },
+                {
+                    "count": 1,
+                    "name": "Thoughtseize"
+                },
+                {
+                    "count": 1,
+                    "name": "Time Walk"
+                }
+            ],
+            "sideboard": [
+                {
+                    "count": 2,
+                    "name": "Commandeer"
+                },
+                {
+                    "count": 2,
+                    "name": "Consign to Memory"
+                },
+                {
+                    "count": 1,
+                    "name": "Dismember"
+                },
+                {
+                    "count": 1,
+                    "name": "Duress"
+                },
+                {
+                    "count": 1,
+                    "name": "Fatal Push"
+                },
+                {
+                    "count": 1,
+                    "name": "Force of Negation"
+                },
+                {
+                    "count": 1,
+                    "name": "Grafdigger's Cage"
+                },
+                {
+                    "count": 1,
+                    "name": "Long Goodbye"
+                },
+                {
+                    "count": 1,
+                    "name": "Mindbreak Trap"
+                },
+                {
+                    "count": 1,
+                    "name": "Mystical Dispute"
+                },
+                {
+                    "count": 1,
+                    "name": "Null Rod"
+                },
+                {
+                    "count": 1,
+                    "name": "Snuff Out"
+                },
+                {
+                    "count": 1,
+                    "name": "Steel Sabotage"
+                }
+            ],
+            "notes": null
+        },
+        {
+            "date": "2026-12-23",
             "player": "Chandlertron",
             "result": null,
             "anchor_uri": "https://www.mtgo.com/decklist/vintage-league-2026-12-2311369#deck_Chandlertron",
@@ -600,201 +795,6 @@
                 {
                     "count": 1,
                     "name": "The Tabernacle at Pendrell Vale"
-                }
-            ],
-            "notes": null
-        },
-        {
-            "date": "2026-12-23",
-            "player": "Miharu_Fuyumiya",
-            "result": null,
-            "anchor_uri": "https://www.mtgo.com/decklist/vintage-league-2026-12-2311369#deck_Miharu_Fuyumiya",
-            "mainboard": [
-                {
-                    "count": 1,
-                    "name": "Black Lotus"
-                },
-                {
-                    "count": 1,
-                    "name": "Mana Crypt"
-                },
-                {
-                    "count": 1,
-                    "name": "Mana Vault"
-                },
-                {
-                    "count": 1,
-                    "name": "Mox Emerald"
-                },
-                {
-                    "count": 1,
-                    "name": "Mox Jet"
-                },
-                {
-                    "count": 1,
-                    "name": "Mox Opal"
-                },
-                {
-                    "count": 1,
-                    "name": "Mox Pearl"
-                },
-                {
-                    "count": 1,
-                    "name": "Mox Ruby"
-                },
-                {
-                    "count": 1,
-                    "name": "Mox Sapphire"
-                },
-                {
-                    "count": 1,
-                    "name": "Sol Ring"
-                },
-                {
-                    "count": 1,
-                    "name": "Soul-Guide Lantern"
-                },
-                {
-                    "count": 1,
-                    "name": "Vexing Bauble"
-                },
-                {
-                    "count": 2,
-                    "name": "Hexing Squelcher"
-                },
-                {
-                    "count": 1,
-                    "name": "Snapcaster Mage"
-                },
-                {
-                    "count": 4,
-                    "name": "Thundertrap Trainer"
-                },
-                {
-                    "count": 1,
-                    "name": "Ancestral Recall"
-                },
-                {
-                    "count": 2,
-                    "name": "Flame of Anor"
-                },
-                {
-                    "count": 2,
-                    "name": "Flusterstorm"
-                },
-                {
-                    "count": 1,
-                    "name": "Force of Negation"
-                },
-                {
-                    "count": 4,
-                    "name": "Force of Will"
-                },
-                {
-                    "count": 1,
-                    "name": "Mental Misstep"
-                },
-                {
-                    "count": 4,
-                    "name": "Paradoxical Outcome"
-                },
-                {
-                    "count": 2,
-                    "name": "Swords to Plowshares"
-                },
-                {
-                    "count": 1,
-                    "name": "Flooded Strand"
-                },
-                {
-                    "count": 1,
-                    "name": "Island"
-                },
-                {
-                    "count": 1,
-                    "name": "Karakas"
-                },
-                {
-                    "count": 2,
-                    "name": "Misty Rainforest"
-                },
-                {
-                    "count": 1,
-                    "name": "Polluted Delta"
-                },
-                {
-                    "count": 2,
-                    "name": "Scalding Tarn"
-                },
-                {
-                    "count": 1,
-                    "name": "Tolarian Academy"
-                },
-                {
-                    "count": 3,
-                    "name": "Tundra"
-                },
-                {
-                    "count": 1,
-                    "name": "Urza's Saga"
-                },
-                {
-                    "count": 2,
-                    "name": "Volcanic Island"
-                },
-                {
-                    "count": 1,
-                    "name": "Forth Eorlingas!"
-                },
-                {
-                    "count": 1,
-                    "name": "Gitaxian Probe"
-                },
-                {
-                    "count": 1,
-                    "name": "Lórien Revealed"
-                },
-                {
-                    "count": 1,
-                    "name": "Prismatic Ending"
-                },
-                {
-                    "count": 4,
-                    "name": "Stock Up"
-                },
-                {
-                    "count": 1,
-                    "name": "Time Walk"
-                }
-            ],
-            "sideboard": [
-                {
-                    "count": 4,
-                    "name": "Commandeer"
-                },
-                {
-                    "count": 1,
-                    "name": "Lurrus of the Dream-Den"
-                },
-                {
-                    "count": 2,
-                    "name": "Pithing Needle"
-                },
-                {
-                    "count": 1,
-                    "name": "Seal of Cleansing"
-                },
-                {
-                    "count": 3,
-                    "name": "Soul-Guide Lantern"
-                },
-                {
-                    "count": 2,
-                    "name": "Swords to Plowshares"
-                },
-                {
-                    "count": 2,
-                    "name": "Test of Talents"
                 }
             ],
             "notes": null
